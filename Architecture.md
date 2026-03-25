@@ -136,3 +136,13 @@ The most important architectural principle is simple:
 - index second
 - search third
 - apply AI selectively
+
+## Repository Status
+
+The logical modules described in this page are now scaffolded in the main repository:
+
+- `backend/`
+- `crawler-agent/`
+- `frontend/`
+
+At this stage, the structure is in place and implementation can proceed without changing the overall architecture.

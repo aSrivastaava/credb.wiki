@@ -44,6 +44,21 @@ CredB Nexus is an offline-first distributed file indexing and intelligent retrie
 4. query indexed records from the web UI
 5. optionally refine top results with LM Studio
 
+## Current Project Status
+
+Phase 1 foundation is complete.
+
+The repository now includes:
+
+- `backend/`
+- `crawler-agent/`
+- `frontend/`
+- `.env.example`
+- `.gitignore`
+- schema and implementation foundation docs
+
+The next implementation step is Phase 2: crawler MVP.
+
 ## Notes
 
 This wiki is designed to stay aligned with the repository docs under `docs/`. As implementation is added, these pages should be updated with exact module names, endpoints, and run instructions.

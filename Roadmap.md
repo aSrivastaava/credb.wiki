@@ -11,6 +11,15 @@ CredB Nexus should be built in phases so that each stage produces a usable, test
 - define crawler scope
 - finalize architecture
 
+Status: completed
+
+Phase 1 outputs now in the repository:
+
+- module folders for backend, crawler agent, and frontend
+- environment variable template
+- schema draft
+- implementation conventions
+
 ## Phase 2: Crawler MVP
 
 - build recursive Java crawler

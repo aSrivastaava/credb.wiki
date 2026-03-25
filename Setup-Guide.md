@@ -2,7 +2,7 @@
 
 ## Current State
 
-The repository currently contains project documentation and architectural guidance. Exact setup commands will depend on the implementation structure once the backend, crawler, and frontend modules are added.
+The repository now contains the initial project scaffold and foundation documentation. Exact build and run commands will be added once backend, crawler, and frontend implementation begins.
 
 This page defines the intended setup path so the implementation can follow a clean deployment model.
 
@@ -12,7 +12,17 @@ This page defines the intended setup path so the implementation can follow a cle
 - `backend/`
 - `crawler-agent/`
 - `docs/`
-- `wiki/`
+
+## Current Repository Baseline
+
+The repository now includes:
+
+- `backend/README.md`
+- `crawler-agent/README.md`
+- `frontend/README.md`
+- `.env.example`
+- `.gitignore`
+- schema and implementation guidance under `docs/`
 
 ## Prototype Setup Shape
 
